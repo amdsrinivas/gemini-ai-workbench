@@ -1,0 +1,4 @@
+BG_LOOP = 'BG_LOOP'
+RELATIME_TASK = 'RELATIME_TASK'
+MODEL = "models/gemini-2.0-flash-live-001"
+API_KEY_VARNAME = 'GEMINI_API_KEY'
